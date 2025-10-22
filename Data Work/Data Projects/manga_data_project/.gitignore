@@ -1,0 +1,21 @@
+# Ignore Python cache and compiled files
+__pycache__/
+*.py[cod]
+
+# Ignore Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore virtual environments
+.env/
+venv/
+ENV/
+env/
+
+# Ignore database files
+*.db
+
+# Ignore system files
+.DS_Store
+
+# Ignore VSCode settings (optional)
+.vscode/
